@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Server</title>
+</head>
+<body>
+    <nav style="background: #f4f4f4; padding: 10px; position: sticky; top: 0;">
+    <a href="WWW.html">Home (WWW)</a> | 
+    <a href="Tcp_IP.html">TCP/IP</a> | 
+    <a href="Webbrowser.html">Browsers</a> | 
+    <a href="WebServer.html">Servers</a> | 
+    <a href="URL.html">URL</a> | 
+    <a href="Dns.html">DNS</a> | 
+    <a href="HTTP.html">HTTP</a> | 
+    <a href="intranet.html">Intranet</a> | 
+    <a href="extranet.html">Extranet</a> | 
+    <a href="multitier.html">Multi-tier</a> | 
+    <a href="ftp.html">FTP</a> | 
+    <a href="html.html">HTML</a> | 
+    <a href="web1.html">Web 1.0</a> | 
+    <a href="web2.html">Web 2.0</a> | 
+    <a href="web3.html">Web 3.0</a> | 
+    <a href="web4.html">Web 4.0</a>
+</nav>
+    <h1>Web Servers</h1>
+    <hr>
+    <h2>Definition</h2>
+    <p>A web server is a software or computer system that handles requests from clients and delivers content. They use HTTP or HTTPS to communicate with the browser. It has the following functions.</p>
+    <ul>
+        <li>Handling Requests: Recieves request from the client (the browser)</li>
+        <li>Serving Content: It sends the requested content to the browser for display.</li>
+        <li>Security: It handles SSL Encryption and other security measures to protect data.</li>
+    </ul>
+    <img src="Images/web-servers.jpg" width="500">
+    <h2>How Web Servers Work</h2>
+    <img src="Images\How_Web_Servers_Work.webp">
+    <table border="1" width="100%" >
+        <tr>
+            <td align="center">
+                <h3>Request</h3>
+                <p align="left">You enter a website's address into your browser.<br>This sends a request to the server hosting that website</p>
+            </td>
+            <td align="center">
+                <h3>DNS Lookup</h3>
+                <p align="left">The browser performs a DNS lookup to the server's IP addres.s</p>
+            </td>
+            <td align="center">
+                <h3>Server Response</h3>
+                <p align="left">The server get the request and sends back the requested files.</p>
+            </td>
+            <td align="center">
+                <h3>Rendering</h3>
+                <p align="left">The browser takes the files sent by the server and renders them in a readable webpage for the user.</p>
+
+            </td>
+        </tr>
+    </table>
+    <h2>Importance of  Web Servers</h2>
+    <ol type="i" start="1">
+        <li>Delivering  Web Content</li>
+        <li>Website Availability</li>
+        <li>Security</li>
+        <li>Scalability</li>
+    </ol>
+    <h2>Types of Web Servers</h2>
+    <p>Web servers can be catergorised into two:</p>
+    <ul>
+        <li>Static Web Servers</li>
+        <li>Dynamic Web Servers</li>
+    </ul>
+    <table>
+        <tr>
+            <td align="center">
+                <h3>Static Web Servers</h3>
+                <ul>
+                    <li>Serves pre built content like HTML files,content remains the same.</li>
+                    <li>Faster since no scripts are processed.</li>
+                    <li>Less flexible since it only serves fixed content.</li>
+                </ul>
+            </td>
+            <td align="center">
+                <h3>Dynamic Web Servers</h3>
+                <ul>
+                    <li>It generates content dynamically by processing scripts based on user requests.</li>
+                    <li>It is slower since content is generated on the fly.</li>
+                    <li>It is more flexible thus it can create customised content for each request.</li>
+                </ul>
+            </td>
+        </tr>
+    </table>
+    <p> The types of web servers are:</p>
+    <img src="Images/types of Web Servers.png"  width=500 align="Right">
+    <ul>
+        <li>Apache Web Server</li>
+<p>Free and open-source<br>
+
+Works on Linux and Windows<br>
+
+Known for being stable, secure, and flexible<br>
+
+ Supports many programming languages<br>
+
+ A great choice for developers<br></p>
+
+<li>NGINX</li>
+High-performance server<br>
+
+Handles many connections at once<br>
+
+Best for static content<br>
+
+Lightweight and scalable<br>
+
+Popular for high-traffic websites<br>
+
+<li>Microsoft IIS (Internet Information Services)</li>
+<p>
+Built for Windows Server<br>
+Easy-to-use management interface<br>
+Extensible with modules<br>
+Best for enterprise-level websites<br>
+Offers high security and reliability<br>
+</p>
+
+<li>Lighttpd Web Server</li>
+<p>
+Open-source and lightweight<br>
+Fast and efficient for high-traffic<br>
+Handles concurrent connections well<br>
+Supports static and dynamic content<br>
+Great for small to medium-sized sites<br>
+</p>
+
+<li>Apache Tomcat Web Server</li>
+<p>
+Designed for Java applications<br>
+Runs Java Servlets and JSP<br>
+Supports dynamic content<br>
+Popular in Java-based web environments<br>
+Flexible and easy to configure<br>
+</p>
+
+<li>Jigsaw Server</li>
+<p>
+Created by W3C for testing<br>
+Used to develop new web standards<br>
+Helps developers experiment with the web<br>
+Not widely used but useful for research<br>
+Supports HTTP/1.1 and HTTP/2<br>
+</p>
+
+<li>Sun Java System Web Server</li>
+<p>
+Developed by Oracle, formerly Sun Microsystems<br>
+Designed for large-scale enterprise applications<br>
+High security and scalability<br>
+Handles both static and dynamic content<br>
+Supports clustering and load balancing<br>
+</p>
+
+<li>LiteSpeed Web Server</li>
+<p>
+Fast and secure commercial server<br>
+Handles high-traffic loads effectively<br>
+Supports dynamic content efficiently<br>
+Popular with hosting providers<br>
+Excellent caching for faster page loads<br>
+</p>
+
+<li>OpenLiteSpeed</li>
+<p>
+Free, open-source version of LiteSpeed<br>
+Fast and scalable<br>
+Ideal for high-traffic websites<br>
+Supports HTTP/2 for faster performance<br>
+Great for budget-conscious users<br>
+</p>
+
+<li>NodeJS Web Server</li>
+<p>
+JavaScript runtime environment<br>
+Ideal for real-time applications<br>
+Handles dynamic content efficiently<br>
+Highly scalable<br>
+Often used for APIs and web apps<br>
+</p>
+    </ul>
+</body>
+</html>

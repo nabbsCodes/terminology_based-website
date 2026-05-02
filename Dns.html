@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOMAIN NAME System</title>
+</head>
+<body>
+    <nav style="background: #f4f4f4; padding: 10px; position: sticky; top: 0;">
+    <a href="WWW.html">Home (WWW)</a> | 
+    <a href="Tcp_IP.html">TCP/IP</a> | 
+    <a href="Webbrowser.html">Browsers</a> | 
+    <a href="WebServer.html">Servers</a> | 
+    <a href="URL.html">URL</a> | 
+    <a href="Dns.html">DNS</a> | 
+    <a href="HTTP.html">HTTP</a> | 
+    <a href="intranet.html">Intranet</a> | 
+    <a href="extranet.html">Extranet</a> | 
+    <a href="multitier.html">Multi-tier</a> | 
+    <a href="ftp.html">FTP</a> | 
+    <a href="html.html">HTML</a> | 
+    <a href="web1.html">Web 1.0</a> | 
+    <a href="web2.html">Web 2.0</a> | 
+    <a href="web3.html">Web 3.0</a> | 
+    <a href="web4.html">Web 4.0</a>
+</nav>
+    <h1>Domain Name System</h1>
+    <hr>
+    <h2>Definition</h2>
+    <p>The Domain Name System(DNS) is the system that translates human-readable domain names to Ip addresses</p>
+    <br>
+    <h2>Structure of the DNS</h2>
+    <p>DNS is hierachical in nature thus enabling scalability and organized domain name resolution across the internet.</p>
+    <img src="Images/Structure_DNS.jpg" width="500" height="500" align="Right">
+    <ol>
+        <li><h3>Root</h3>
+            <p>The topmost level of the DNS hierarchy.
+                <ul>
+                    <li>Represented by a dot (.) at the end of a domain name</li>
+                    <li>Acts as the starting point of domain resolution</li>
+                </ul>
+            </p>
+        </li>
+        <li><h3>Top-Level Domains (TLDs)</h3>
+            <p>The level directly below the root that defines domain extensions.</p>
+            <ul>
+                <li>Includes extensions like .com, .org, .net, .edu</li>
+                <li>Helps categorize domains by purpose or region</li>
+            </ul>
+        </li>
+        <li><h3>Second-Level Domains</h3>
+                <p>The main domain name registered by an organization.</p>
+                <ul>
+                    <li>Appears before the TLD(eg:"Citizen" in Citizen.com)</li>
+                    <li>Uniquely identifies a domain under a TLD</li>
+                </ul>
+        </li>
+        <li><h3>Subdomains</h3>
+            <p>Extensions of the main domain used for organization.</p>
+            <ul>
+                <li>Examples: www, mail, blog</li>
+                <li>Helps structure different parts of a website</li>
+            </ul>
+        </li>
+        <li><h3>Hostnames</h3>
+            <p>Identifies specific servers or devices within a domain</p>
+            <ul>
+                <li>Examples: web1, mailserver, ftp</li>
+                <li>Maps to actual IP addresses using DNS records</li>
+            </ul>
+        </li>
+    </ol>
+    <h2>Types of Domain</h2>
+    <img src="Images/types of Domains.webp" width ="500" >
+    <br>
+<h3>1. Generic Domains (gTLDs)</h3>
+<p>These domains are used for general purposes and are not tied to any country.</p>
+<ul>
+    <li>Include extensions like .com, .org, .net</li>
+    <li>Not restricted to any specific country</li>
+    <li>Used for commercial, organizational, and educational purposes</li>
+</ul>
+
+<h3>2. Country Code Domains (ccTLDs)</h3>
+<p>These domains represent specific countries or geographic regions.</p>
+<ul>
+    <li>Examples: .in (India), .us (USA), .uk (UK), .jp (Japan)</li>
+    <li>Managed by respective national authorities</li>
+</ul>
+
+<h3>3. Reverse DNS</h3>
+<p>These domains are used to map IP addresses back to domain names.</p>
+<ul>
+    <li>Used for reverse lookup (IP address → domain name)</li>
+    <li>IPv4 uses in-addr.arpa</li>
+    <li>IPv6 uses ip6.arpa</li>
+    <li>Uses PTR (Pointer) records</li>
+</ul>
+<h2>How the DNS works</h2>
+<img src="Images/step1 of DNS working.webp" width="500" align="left" hspace="20" vspace="20">
+<img src="Images/dns_resolver_step2.webp" width="500" align="left" hspace="20" vspace="20">
+<img src="Images/DNS Working step3.webp" width="500" align="left" hspace="20" vspace="20">
+<img src="Images/dns_resolver_step4.webp" width="500" align="left" hspace="20" vspace="20">
+<img src="Images/step_5.webp" width="500" align="left" hspace="20" vspace="20">
+</body>
+</html>

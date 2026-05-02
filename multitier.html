@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multitier Architecture</title>
+</head>
+<body>
+    <nav style="background: #f4f4f4; padding: 10px; position: sticky; top: 0;">
+    <a href="WWW.html">Home (WWW)</a> | 
+    <a href="Tcp_IP.html">TCP/IP</a> | 
+    <a href="Webbrowser.html">Browsers</a> | 
+    <a href="WebServer.html">Servers</a> | 
+    <a href="URL.html">URL</a> | 
+    <a href="Dns.html">DNS</a> | 
+    <a href="HTTP.html">HTTP</a> | 
+    <a href="intranet.html">Intranet</a> | 
+    <a href="extranet.html">Extranet</a> | 
+    <a href="multitier.html">Multi-tier</a> | 
+    <a href="ftp.html">FTP</a> | 
+    <a href="html.html">HTML</a> | 
+    <a href="web1.html">Web 1.0</a> | 
+    <a href="web2.html">Web 2.0</a> | 
+    <a href="web3.html">Web 3.0</a> | 
+    <a href="web4.html">Web 4.0</a>
+</nav>
+<h1>Multitier Architecture</h1>
+<hr>
+<h2>Definition</h2>
+<p>Multitier architecture (N-tier architecture) is a software design pattern where an application is separated into distinct logical and physical tiers—usually Presentation, Application, and Data—that run on separate servers or infrastructure. This structure enables improved scalability, security, and maintainability by allowing independent updates and resource management for each layer .</p>
+<h2>Three-Tier Architecture</h2>
+<img src="Images/Multi-tier architecturewebp.webp" width="500">
+
+
+<table border="1" width="500">
+
+    <tr>
+        <th>Category</th>
+        <th>Presentation Tier</th>
+        <th>Application Tier</th>
+        <th>Data Tier</th>
+    </tr>
+
+    <tr>
+        <td><b>Description</b></td>
+        <td>User interface layer that handles interaction and displays information without business logic.</td>
+        <td>Middle layer that processes data, applies business rules, and manages workflows.</td>
+        <td>Storage layer responsible for managing, retrieving, and securing data.</td>
+    </tr>
+
+    <tr>
+        <td><b>Key Components</b></td>
+        <td>Web browsers, mobile apps, desktop apps, UI elements (buttons, forms, menus), presentation logic.</td>
+        <td>Application servers, APIs, business logic, middleware.</td>
+        <td>Databases, data access layer, data models, file systems, cloud storage.</td>
+    </tr>
+
+    <tr>
+        <td><b>Example</b></td>
+        <td>E-commerce website pages like product listings, cart, and checkout screens.</td>
+        <td>Online banking systems handling logins, transactions, and account balances.</td>
+        <td>Social media databases storing profiles, posts, comments, and media files.</td>
+    </tr>
+
+</table>
+<h2>How the Tiers communicate</h2>
+
+<h3>Presentation Tier to Application Tier</h3>
+<p>
+Users interact with the system through the interface and send requests. These requests are transmitted using HTTP in web-based systems. API calls are also used to request or send data, often in formats such as JSON or XML.
+</p>
+
+<h3>Application Tier to Data Tier</h3>
+<p>
+The application tier processes user requests and applies business logic. It then sends database queries such as SELECT, INSERT, UPDATE, or DELETE to retrieve or modify data in the database.
+</p>
+
+<h3>Data Tier to Application Tier</h3>
+<p>
+The data tier processes the queries, retrieves or updates information from the database, and returns the results. Data is often serialized into formats like JSON or XML before being sent back.
+</p>
+
+<h3>Application Tier to Presentation Tier</h3>
+<p>
+The application tier processes the returned data and generates a response. It may format the data into HTML or structured output before sending it back to the presentation tier for display.
+</p>
+<h2>Benefits of Three-Tier Architecture</h2>
+
+<ul>
+    <li>Widely used and versatile for many types of applications</li>
+    <li>Easily scalable by adding more servers</li>
+</ul>
+
+<h2>Drawbacks of Three-Tier Architecture</h2>
+
+<ul>
+    <li>High resource consumption as traffic increases</li>
+    <li>Complex codebase that is harder to manage over time</li>
+    <li>Limited organizational scalability due to developer conflicts</li>
+</ul>
+</body>
+</html>

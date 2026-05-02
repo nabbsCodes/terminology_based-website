@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>File Transfer Protocol</title>
+</head>
+<body>
+     <nav style="background: #f4f4f4; padding: 10px; position: sticky; top: 0;">
+    <a href="WWW.html">Home (WWW)</a> | 
+    <a href="Tcp_IP.html">TCP/IP</a> | 
+    <a href="Webbrowser.html">Browsers</a> | 
+    <a href="WebServer.html">Servers</a> | 
+    <a href="URL.html">URL</a> | 
+    <a href="Dns.html">DNS</a> | 
+    <a href="HTTP.html">HTTP</a> | 
+    <a href="intranet.html">Intranet</a> | 
+    <a href="extranet.html">Extranet</a> | 
+    <a href="multitier.html">Multi-tier</a> | 
+    <a href="ftp.html">FTP</a> | 
+    <a href="html.html">HTML</a> | 
+    <a href="web1.html">Web 1.0</a> | 
+    <a href="web2.html">Web 2.0</a> | 
+    <a href="web3.html">Web 3.0</a> | 
+    <a href="web4.html">Web 4.0</a>
+</nav>
+<h1>File Transfer Protocol</h1>
+<hr>
+<h2>Definition</h2>
+<p>File Transfer Protocol (FTP) is a standard network protocol used to transfer files between a client and server on a TCP/IP network, commonly for website management and large file transfers. It uses separate connections for commands (port 21) and data (port 20).</p>
+<h2>How does FTP work ?</h2>
+<img src="Images/FTP-File-Transfer-Protocol.webp" width="500">
+
+<p>
+FTP is a client–server protocol that uses two channels to establish connection: a control channel and a data channel. The control connection uses port 21 and is responsible for commands and authentication.
+</p>
+
+<p>
+The client contacts the server on port 21 and performs authentication using a username and password or anonymous login. After successful login, the client browses directories using commands like <b>ls</b> and <b>cd</b>.
+</p>
+
+<p>
+When a file transfer is requested, the server opens a new data connection to the client. This data connection is used for transferring files using commands such as <b>get</b> and <b>put</b>. Once the file transfer is complete, the data connection closes, but the control connection remains open for additional commands and transfers.
+</p>
+
+<p>
+FTP supports both active and passive modes of communication. In active mode, the server takes an active role by approving requests for data. In passive mode, the server does not actively maintain the connection, and the user establishes both connections.
+</p>
+<h2>Data Types and Transfer Modes in FTP</h2>
+
+<p>
+FTP supports different data types and transmission modes to handle file transfers efficiently across systems.
+</p>
+
+<h3>Data Types</h3>
+
+<ul>
+    <li>ASCII (Type A): Used for text files. It converts line endings between different operating systems.</li>
+    <li>Image/Binary (Type I): Transfers files byte-by-byte without changes. Used for images, videos, and executable files.</li>
+</ul>
+
+<h3>Transmission Modes</h3>
+
+<ul>
+    <li>Stream Mode: Data is sent as a continuous stream of bytes, while TCP handles fragmentation.</li>
+    <li>Block Mode: Data is sent in structured blocks with headers for better control.</li>
+    <li>Compressed Mode: Data is compressed using methods like RLE to reduce bandwidth usage.</li>
+</ul>
+</body>
+</html>

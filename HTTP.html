@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTTP</title>
+</head>
+<body>
+    <nav style="background: #f4f4f4; padding: 10px; position: sticky; top: 0;">
+    <a href="WWW.html">Home (WWW)</a> | 
+    <a href="Tcp_IP.html">TCP/IP</a> | 
+    <a href="Webbrowser.html">Browsers</a> | 
+    <a href="WebServer.html">Servers</a> | 
+    <a href="URL.html">URL</a> | 
+    <a href="Dns.html">DNS</a> | 
+    <a href="HTTP.html">HTTP</a> | 
+    <a href="intranet.html">Intranet</a> | 
+    <a href="extranet.html">Extranet</a> | 
+    <a href="multitier.html">Multi-tier</a> | 
+    <a href="ftp.html">FTP</a> | 
+    <a href="html.html">HTML</a> | 
+    <a href="web1.html">Web 1.0</a> | 
+    <a href="web2.html">Web 2.0</a> | 
+    <a href="web3.html">Web 3.0</a> | 
+    <a href="web4.html">Web 4.0</a>
+</nav>
+    <h1>HyperText Transfer Protocol</h1>
+    <hr>
+    <h2>Defintion</h2>
+    <p>The Hypertext Transfer Protocol (HTTP) is an application-layer protocol that serves as the foundation for data exchange on the World Wide Web. It defines a standardized set of rules for how messages are formatted and transmitted between networked devices, specifically web browsers (the clients) and web servers.</p>
+    <img src="Images/HTTP-.gif" width="500" >
+    <br>
+    <h2>How HTTP works</h2>
+    <h3>Open the web Browser</h3>
+    <p>The user opens the browser and types in the url of the webpage required or follows the liink of the page</p>
+    <h3>DNS lookup</h3>
+    <p>The DNS then looks up the Ip address of said webpage </p>
+    <h3>Send HTTP Request</h3>
+    <p>Once the website's ip address has being found, the browser send a HTTP request to the server.the request asks the server for the need data to display the page.</p>
+    <h3>Server Response</h3>
+    <p>The sever processes the request and send a HTTP Response which contains the data needed</p>
+    <h3>Rendering the Webpage</h3>
+    <p>The Web Browser receives the data from the web server and displays it on the webpage on thr User's screen</p>
+<h2>Common HTTP Methods</h2>
+<img src="Images/http methods.jpg" width="500" align="Left" hspace="20px">
+<ul>
+    <li> GET :Requests data from a specified resource </li>
+    <li>POST:Submits data to be processed to a specified resource</li>
+    <li>PUT: Uploads a representation of the specified URI.</li>
+    <li>DELETE: Deletes the specified resource.</li>
+</ul>
+<br>
+ <h2>Status Codes</h2>
+        <p>Status codes are issued by a server in response to a client's request:</p>
+        <ul>
+            <li>200 OK: The request was successful.</li>
+            <li>301 Moved Permanently: The resource has been assigned a new permanent URI.</li>
+            <li>404 Not Found: The server cannot find the requested resource.</li>
+            <li>500 Internal Server Error: A generic error message when the server encounters an unexpected condition.</li>
+        </ul>
+        <h2> HTTP vs. HTTPS</h2>
+        
+        <p>HTTPS (Hypertext Transfer Protocol Secure) is the secure version of HTTP. It uses SSL/TLS encryption to protect the data sent between the browser and the server, ensuring privacy and data integrity.</p>
+         <h2> Evolution of HTTP</h2>
+    
+        <ul>
+            <li>HTTP/1.1: Introduced persistent connections to improve performance.</li>
+            <li>HTTP/2: Allowed multiple requests and responses to be sent simultaneously over a single connection (multiplexing).</li>
+            <li>HTTP/3: Uses QUIC protocol to reduce latency and improve speed on modern mobile networks.</li>
+        </ul>
+</body>
+</html>

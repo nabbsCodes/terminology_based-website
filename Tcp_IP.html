@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TCP/IP</title>
+</head>
+<body>
+    <nav style="background: #f4f4f4; padding: 10px; position: sticky; top: 0;">
+    <a href="WWW.html">Home (WWW)</a> | 
+    <a href="Tcp_IP.html">TCP/IP</a> | 
+    <a href="Webbrowser.html">Browsers</a> | 
+    <a href="WebServer.html">Servers</a> | 
+    <a href="URL.html">URL</a> | 
+    <a href="Dns.html">DNS</a> | 
+    <a href="HTTP.html">HTTP</a> | 
+    <a href="intranet.html">Intranet</a> | 
+    <a href="extranet.html">Extranet</a> | 
+    <a href="multitier.html">Multi-tier</a> | 
+    <a href="ftp.html">FTP</a> | 
+    <a href="html.html">HTML</a> | 
+    <a href="web1.html">Web 1.0</a> | 
+    <a href="web2.html">Web 2.0</a> | 
+    <a href="web3.html">Web 3.0</a> | 
+    <a href="web4.html">Web 4.0</a>
+</nav>
+    <h1>TRANSMISSION CONTROL PROTOCOL/INTERNET PROTOCOL</h1>
+    <hr>
+    <h2 style="text-decoration: underline;">Definition</h2>
+    <p>These are the fundamental rules that a device follows when communicating with other devices on the Internet and other networks .<br>It breaks data into packets, routes them, and ensures reliable, ordered delivery between devices. <br> The Transmission Control Protocol is responsible for breaking data into packets, managing flow control, and ensuring all packets arrive correctly at the destination while the Internet Protocol handles the addressing (IP address) and routing of packets to ensure they reach the correct destination network and host.<br> The model is organized into four layers: </p>
+        <ul>
+            <li>Network Acccess</li>
+            <li>Internet</li>
+            <li>Transport</li>
+            <li>Application</li>
+        </ul>   
+        <h3>The Application Layer</h3>
+        <p>The Application Layer is the closest to the user. It creates data and allows software to access the network . The protocols in this layer are:</p>
+        <img src="Images/application-layer.gif" width="500" align="left" hspace="20px">
+        <br>
+        <br>
+        <br>
+        <ul>
+            <li>HTTP(HyperText Transfer Protocol)</li>
+            <li>HTTPS(HyperText Transfer Protocol Secure)</li>
+            <li>FTP(File Transfer Protocol)</li>
+            <li>SMTP(Simple Mail Transfer Protocol)</li>
+            <li>DNS(Domain Name Server)</li>
+        </ul>
+        <h3>The Transport Layer</h3>
+        <p>The Transport Layer manages end-to-end communication, ensuring data is broken into segments, transmitted accurately, and reassembled in order, with error correction and flow control. The Protocols in this layer are :</p>
+        <img src="Images/transport_layer_protocols.webp" width="500" align="left">
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <ul>
+            <li>TCP(Transmission Control Protocol)</li>
+            <li>UDP(User Datagram Protocol)</li>
+        </ul>
+        <h3>The Internet Layer </h3>
+        <p>The Internet layer handles addressing and routing, sending data packets across networks to their destination using IP addresses It has the following protocols:</p>
+        <img src="Images/internet_layer.webp" width="500" align="left">
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <ul>
+            <li>IPV4(Internet Protocol Version 4)</li>
+            <li>IPV6(Internet Protocol Version 6)</li>
+            <li>ICMP(Internet Control Message Protocol)</li>
+        </ul>
+        <h3>The Network Access Layer</h3>
+        <p> The Network Access layer manages the physical transmission of data, handling how data is formatted for, and sent over, physical network hardware. The protocols in this layer are :</p>
+        <img src="Images/network_access_link_layer_.webp" width="500" align="left">
+        <br>
+        <br>
+        <br>
+        <br><br>
+        <ul>
+            <li>Ethernet </li>
+            <li>Wi-Fi</li>
+        </ul>
+        <h2>How The TCP/IP Works </h2>
+        <img src="Images/working-of-tcp.webp" width="500" align="left">
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <h3>When Sending Data (Sender to Receiver)</h3>
+        <p>Application Layer: The user’s software (like a web browser or email client) creates the data and passes it to the next layer.<br>
+        Transport Layer: The data is broken into segments, and TCP or UDP adds control information to ensure reliable delivery or fast transmission.<br>
+        Internet Layer: Each segment is encapsulated into packets with IP addresses so it can be routed across networks to the destination device.<br>
+        Network Access (Link) Layer: The packets are converted into frames suitable for the physical network (Ethernet, Wi-Fi) and transmitted over cables or wireless signals.<br></p>
+        <h3>When Receiving Data (At the Destination)</h3>
+        <p>Network Access Layer: The frames are received from the physical medium and checked for errors.<br>
+        Internet Layer: Frames are unpacked to extract packets and use the IP address to ensure it reaches the correct device.<br>
+        Transport Layer: Segments are reassembled into the original message, and any missing or corrupted data is corrected (if TCP is used).<br>
+        Application Layer: The complete data is delivered to the user application (like the browser displaying a webpage or the email client showing a message).<br></p>
+        <br>
+        <h3>Advantages</h3>
+        <ul>
+            <li>Widely Used: Forms the foundation of the Internet and most modern networks.</li>
+            <li>Platform Independent: Works on different hardware and operating systems.</li>
+            <li>Reliable Communication: TCP ensures error checking, delivery confirmation, and data integrity.</li>
+            <li>Scalable: Can support small networks to global Internet-scale networks.</li>
+            <li>Open Standard: Free to use and not controlled by a single organization.</li>
+        </ul>
+        <h3>Disadvantages</h3>
+        <ul>
+            <li>Complexity for Beginners: Can be difficult to fully understand all protocols.</li>
+            <li>No Strict Layer Enforcement: Unlike OSI, layer boundaries are not rigid, which may cause implementation variations.</li>
+            <li>Overhead: TCP’s error checking and reliability features can add extra data overhead.</li>
+            <li>Security Limitations: Basic TCP/IP was not designed with strong built-in security; additional protocols like TLS/SSL are needed.</li>
+            <li>Limited Multimedia Support: Original design focused on data, not optimized for real-time audio/video (needs extra protocols).</li>
+        </ul>
+
+</body>
+</html>
